@@ -966,7 +966,7 @@ const RosegoldScratchCard = () => {
           <Sparkles className="w-3.5 h-3.5 text-[#f6d5c8]" />
         </span>
           <h2 className="font-cinzel text-2xl sm:text-4xl rosegold-foil-text font-bold">
-            The Royal Decree
+            The Wedding Invitation
           </h2>
         </motion.div>
 
@@ -1251,7 +1251,7 @@ const RoyalEventsShowcase = () => {
             className="text-center mb-14"
         >
           <p className="text-xs uppercase tracking-[0.36em] text-[#dfa290] mb-2">
-            Royal Itinerary
+            Itinerary
           </p>
           <h2 className="font-cinzel text-3xl sm:text-5xl rosegold-foil-text font-bold">
             Wedding Celebrations
@@ -1440,7 +1440,7 @@ const ArchitecturalVenuePlaque = () => {
           <div className="w-24 h-[1px] bg-[#dfa290]/50 mx-auto my-6" />
 
           <p className="text-sm text-[#f6d5c8]/75 max-w-md mx-auto mb-8 leading-relaxed">
-            Open Google Maps for direct navigation to Zam Zam Marriage Hall for all three ceremonies.
+            Open Google Maps for direct navigation to Zam Zam Marriage Hall for ceremony.
           </p>
 
           <motion.a
