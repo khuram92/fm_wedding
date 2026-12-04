@@ -1,36 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="KS icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
     <defs>
-
-        <linearGradient id="roseGoldRing" x1="15%" y1="10%" x2="85%" y2="90%">
-            <stop offset="0%" stop-color="#c48e79" />
-            <stop offset="22%" stop-color="#f0cbb8" />
-            <stop offset="48%" stop-color="#a86d58" />
-            <stop offset="75%" stop-color="#e3b6a0" />
-            <stop offset="100%" stop-color="#8b5544" />
+        <linearGradient id="roseGold" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#e5b8a1"/>
+            <stop offset="30%" stop-color="#c68e74"/>
+            <stop offset="50%" stop-color="#f2d0be"/>
+            <stop offset="75%" stop-color="#b87c62"/>
+            <stop offset="100%" stop-color="#e5b8a1"/>
         </linearGradient>
-
-
-        <radialGradient id="burgundyFace" cx="50%" cy="42%" r="60%">
-            <stop offset="0%" stop-color="#3a0812" />
-            <stop offset="70%" stop-color="#29040b" />
-            <stop offset="100%" stop-color="#1b0207" />
-        </radialGradient>
-
-
-        <filter id="badgeShadow" x="-15%" y="-15%" width="130%" height="130%">
-            <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#000000" flood-opacity="0.55" />
-        </filter>
     </defs>
-
-
-    <circle cx="128" cy="128" r="112" fill="none" stroke="url(#roseGoldRing)" stroke-width="11" filter="url(#badgeShadow)" />
-
-
-    <circle cx="128" cy="128" r="105.5" fill="none" stroke="#f5d7c8" stroke-opacity="0.28" stroke-width="1.2" />
-
-
-    <circle cx="128" cy="128" r="105" fill="url(#burgundyFace)" />
-
-
-    <text x="128" y="153" text-anchor="middle" fill="#edd0c2" font-family="&#39;Playfair Display&#39;, &#39;Didot&#39;, &#39;Bodoni MT&#39;, &#39;Times New Roman&#39;, Georgia, serif" font-size="88" font-weight="600" letter-spacing="2">KS</text>
+    <circle cx="128" cy="128" r="118" fill="#23070b" stroke="url(#roseGold)" stroke-width="12"/>
+    <text x="128" y="134" text-anchor="middle" dominant-baseline="middle" fill="url(#roseGold)" font-family="Georgia, 'Times New Roman', serif" font-size="88" font-weight="bold" letter-spacing="4">FM</text>
 </svg>
