@@ -1017,7 +1017,7 @@ const AstrolabeCountdown = () => {
                     Mehndi Night Countdown
                 </h2>
                 <p className="font-cormorant italic text-base sm:text-lg text-[#fbcfe8]/85 mb-8">
-                    Friday, 25 December 2026
+                    Saturday, 26 December 2026
                 </p>
 
                 <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 sm:gap-6 max-w-2xl mx-auto">
@@ -1051,7 +1051,7 @@ const RoyalEventsShowcase = () => {
             name: 'MEHNDI',
             urduTitle: 'رسمِ حنا',
             day: 'Friday',
-            date: '25 December 2026',
+            date: '26 December 2026',
             time: '7:00 PM',
             venueLabel: 'Venue',
             venue: 'Babar Town, Garh Road Samundri',
@@ -1073,7 +1073,7 @@ const RoyalEventsShowcase = () => {
             name: 'BARAT',
             urduTitle: 'بارات',
             day: 'Saturday',
-            date: '26 December 2026',
+            date: '27 December 2026',
             time: '5:00 PM',
             venueLabel: 'Marriage Hall',
             venue: 'Zam Zam Marriage Hall, Samundri',
@@ -1480,7 +1480,7 @@ export default function App() {
                             <div className="flex items-center justify-center gap-4 mt-6">
                                 <span className="w-16 sm:w-28 h-[1px] bg-gradient-to-r from-transparent to-[#f5c76b]" />
                                 <span className="font-cormorant italic text-lg sm:text-xl text-[#fbcfe8]">
-                  25 • 26 December 2026
+                  26 • 27 December 2026
                 </span>
                                 <span className="w-16 sm:w-28 h-[1px] bg-gradient-to-l from-transparent to-[#f5c76b]" />
                             </div>
